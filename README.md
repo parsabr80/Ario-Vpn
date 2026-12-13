@@ -1,50 +1,98 @@
-# Welcome to your Expo app 👋
+# Ariovpn
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+**Ariovpn** is a cross-platform VPN mobile application built with React Native and Expo, designed to provide users with a simple, accessible, and seamless connection experience.
 
-## Get started
+The project focuses on delivering a clean and intuitive user interface, reliable connectivity, and a lightweight user experience across Android and iOS devices.
 
-1. Install dependencies
+## ✨ Project Goals
 
-   ```bash
-   npm install
-   ```
+- **Simple Connectivity:** Easy-to-use VPN connection and disconnection.
+- **Minimal UI/UX:** Clean, modern, and user-friendly interface.
+- **Cross-Platform:** Designed for Android and iOS.
+- **Ad-Supported Model:** Exploring an advertising-based monetization model to make the service accessible to users.
+- **Scalability:** Built with future improvements and additional features in mind.
 
-2. Start the app
+## 🛠️ Tech Stack
 
-   ```bash
-   npx expo start
-   ```
+- React Native
+- Expo
+- Expo Router
+- JavaScript / TypeScript
+- NativeWind (planned)
 
-In the output, you'll find options to open the app in a
+## 📱 Planned Features
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- VPN connection and disconnection management
+- Connection status monitoring
+- Data usage tracking
+- Server status and connection information
+- In-app advertising integration
+- User settings and preferences
+- Responsive layouts for Android and iOS
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 🚀 Getting Started
 
-## Get a fresh project
+### Prerequisites
 
-When you're ready, run:
+- Node.js
+- npm
+- Expo Go or an Android/iOS development environment
+
+### Installation
+
+Clone the repository:
 
 ```bash
-npm run reset-project
+git clone https://github.com/YOUR_USERNAME/Ariovpn.git
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Navigate to the project directory:
 
-## Learn more
+```bash
+cd Ariovpn
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+Install dependencies:
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+npm install
+```
 
-## Join the community
+### Run the Development Server
 
-Join our community of developers creating universal apps.
+```bash
+npx expo start
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+You can then run the application using:
+
+- Android Emulator
+- iOS Simulator
+- Expo Go
+
+## 📂 Project Structure
+
+```text
+Ariovpn/
+├── app/              # Application screens and routes
+├── assets/           # Images, icons and fonts
+├── components/       # Reusable UI components
+├── constants/        # Application constants
+├── hooks/            # Custom React hooks
+├── package.json
+└── app.json
+```
+
+## 🚧 Development Status
+
+Ariovpn is currently under active development.
+
+The initial development phase focuses on UI/UX design, application architecture, and cross-platform frontend implementation. VPN connectivity, server infrastructure, and advertising integration will be introduced in subsequent development phases.
+
+## 🎯 Vision
+
+The goal of Ariovpn is to build a lightweight and accessible VPN application with a focus on usability, performance, and a sustainable advertising-supported business model.
+
+---
+
+**Built with ❤️ using React Native and Expo.**
