@@ -96,3 +96,9 @@ The goal of Ariovpn is to build a lightweight and accessible VPN application wit
 ---
 
 **Built with ❤️ using React Native and Expo.**
+## 📄 Copyright
+
+Copyright © 2026 Parsa Bahrami. All rights reserved.
+
+This project is proprietary software. Unauthorized copying,
+modification, distribution, or commercial use is prohibited.
